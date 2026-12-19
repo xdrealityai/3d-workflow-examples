@@ -1,0 +1,129 @@
+{
+  "aiInferencePerformed": false,
+  "assetLicense": "CC0-1.0",
+  "cases": [
+    {
+      "id": "fluted-vessel",
+      "report": "fluted-vessel/report.json"
+    },
+    {
+      "id": "bored-knob",
+      "report": "bored-knob/report.json"
+    },
+    {
+      "id": "ridge-terrain",
+      "report": "ridge-terrain/report.json"
+    }
+  ],
+  "files": [
+    {
+      "bytes": 20363,
+      "path": "fluted-vessel/source.obj",
+      "sha256": "a49f4b83d72e79e48479ff047a5cce6c215d84a3884167a5f766efc1dec28924"
+    },
+    {
+      "bytes": 38484,
+      "path": "fluted-vessel/source.stl",
+      "sha256": "29245994a361fbe92b5fc1502f36de1fbf1aa8e20818dcf9a57564421ff7a053"
+    },
+    {
+      "bytes": 86529,
+      "path": "fluted-vessel/source.svg",
+      "sha256": "633f087b75d8686db52da4b00982a9506acf02ba7a032ac1a0058843e098e134"
+    },
+    {
+      "bytes": 9819,
+      "path": "fluted-vessel/coarse.obj",
+      "sha256": "06173257bbaa952339453515fe2e6f88081423de5ce5176668cfe7e56bdd0d22"
+    },
+    {
+      "bytes": 19284,
+      "path": "fluted-vessel/coarse.stl",
+      "sha256": "b0cf16d8561ccd95c13faeef92ec1de8684237423c941fc9eac8cb4205834916"
+    },
+    {
+      "bytes": 43449,
+      "path": "fluted-vessel/coarse.svg",
+      "sha256": "b650059fc71f4fa9d2bf3c803f80b8be175cf554940bf8e3998ac95f9df448be"
+    },
+    {
+      "bytes": 1246,
+      "path": "fluted-vessel/report.json",
+      "sha256": "76f7774390963b41ec561f70f12b2955428036134c8aa9949f698222f68b8bf5"
+    },
+    {
+      "bytes": 20371,
+      "path": "bored-knob/source.obj",
+      "sha256": "d473a53c3115d96691ed82904e54f027d271c3a88cd4189ad05c84c6872d5bfd"
+    },
+    {
+      "bytes": 38484,
+      "path": "bored-knob/source.stl",
+      "sha256": "2fd9de3190f267fac1b3ffcb5bd335a89776ac58dab987f646a42ef58c4477e1"
+    },
+    {
+      "bytes": 86907,
+      "path": "bored-knob/source.svg",
+      "sha256": "04c6ad5fc122fb79210e4a4501d110611a6c4bf26fdfc816df65412ccb1fbe09"
+    },
+    {
+      "bytes": 9731,
+      "path": "bored-knob/coarse.obj",
+      "sha256": "54b4c45cf29e7c1a00822e79cba8f753984af90e1f5156b924e5d28248a0a7b2"
+    },
+    {
+      "bytes": 19284,
+      "path": "bored-knob/coarse.stl",
+      "sha256": "c5d51c9922f78a55e2aab64ed9a8512ca6a69c6fb49b8e0b9c8a41d5d3d25d73"
+    },
+    {
+      "bytes": 43635,
+      "path": "bored-knob/coarse.svg",
+      "sha256": "dba3f73a398d75a1b225c46e9dc58261df4e30e61416f5e028493f41a5d3d942"
+    },
+    {
+      "bytes": 1243,
+      "path": "bored-knob/report.json",
+      "sha256": "8c4f5d518ef0f82f4d1a9b9aebf574024d5f6bd2442820043ec175b3295410df"
+    },
+    {
+      "bytes": 49291,
+      "path": "ridge-terrain/source.obj",
+      "sha256": "82ac2e7a072d7b0217c29c0809f1c6820ca0393f1ee4b833a55980f3b3b012de"
+    },
+    {
+      "bytes": 78484,
+      "path": "ridge-terrain/source.stl",
+      "sha256": "72c6fb2a9f2ee05709de429600dffc44e053e07d050d9d0db83c14f8834e1a83"
+    },
+    {
+      "bytes": 177427,
+      "path": "ridge-terrain/source.svg",
+      "sha256": "05219760791173d3e48d375bf57a2b2f140f66a8ea828786618e2d504c206024"
+    },
+    {
+      "bytes": 12325,
+      "path": "ridge-terrain/coarse.obj",
+      "sha256": "bdb00935b9a0db5a271fe275fbb9646898c1c247df181b7e3a7a70c5917bc715"
+    },
+    {
+      "bytes": 19684,
+      "path": "ridge-terrain/coarse.stl",
+      "sha256": "e54af01ff39d4f1151eac83ab49a9ef819156b67bad9970714f768d37f305903"
+    },
+    {
+      "bytes": 44620,
+      "path": "ridge-terrain/coarse.svg",
+      "sha256": "9954b251caff173a94894a6e72cba8fbbfe84387adc79f50a2bf1c558dc1707a"
+    },
+    {
+      "bytes": 1267,
+      "path": "ridge-terrain/report.json",
+      "sha256": "67ce69edf6d0c9ca43827982db25e7a814eba907855b7a687fbc2047501ff885"
+    }
+  ],
+  "generator": "scripts/build_examples.py",
+  "origin": "Original procedural geometry, not an AI model or customer work.",
+  "physicalPrintingTested": false,
+  "schemaVersion": 1
+}

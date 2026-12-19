@@ -1,0 +1,51 @@
+{
+  "case": "bored-knob",
+  "coarse": {
+    "boundaryEdges": 0,
+    "closedEdgeTopology": true,
+    "degenerateFaces": 0,
+    "dimensions": [
+      31.2,
+      12,
+      31.2
+    ],
+    "duplicateFaces": 0,
+    "inconsistentEdges": 0,
+    "limitations": [
+      "Index-based edge checks; not a self-intersection or wall-thickness test.",
+      "A successful export does not establish physical printability."
+    ],
+    "nonManifoldEdges": 0,
+    "proceduralResolution": 48,
+    "triangles": 384,
+    "unit": "mm",
+    "upAxis": "Y",
+    "vertices": 192
+  },
+  "isGeneralMeshSimplifier": false,
+  "method": "Re-evaluate the known procedural shape at fewer samples.",
+  "source": {
+    "boundaryEdges": 0,
+    "closedEdgeTopology": true,
+    "degenerateFaces": 0,
+    "dimensions": [
+      31.2,
+      12,
+      31.2
+    ],
+    "duplicateFaces": 0,
+    "inconsistentEdges": 0,
+    "limitations": [
+      "Index-based edge checks; not a self-intersection or wall-thickness test.",
+      "A successful export does not establish physical printability."
+    ],
+    "nonManifoldEdges": 0,
+    "proceduralResolution": 96,
+    "triangles": 768,
+    "unit": "mm",
+    "upAxis": "Y",
+    "vertices": 384
+  },
+  "triangleReduction": 0.5,
+  "unit": "mm"
+}

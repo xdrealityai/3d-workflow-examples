@@ -1,0 +1,51 @@
+{
+  "case": "ridge-terrain",
+  "coarse": {
+    "boundaryEdges": 56,
+    "closedEdgeTopology": false,
+    "degenerateFaces": 0,
+    "dimensions": [
+      60.0,
+      17.618143,
+      60.0
+    ],
+    "duplicateFaces": 0,
+    "inconsistentEdges": 0,
+    "limitations": [
+      "Index-based edge checks; not a self-intersection or wall-thickness test.",
+      "A successful export does not establish physical printability."
+    ],
+    "nonManifoldEdges": 0,
+    "proceduralResolution": 14,
+    "triangles": 392,
+    "unit": "mm",
+    "upAxis": "Y",
+    "vertices": 225
+  },
+  "isGeneralMeshSimplifier": false,
+  "method": "Re-evaluate the known procedural shape at fewer samples.",
+  "source": {
+    "boundaryEdges": 112,
+    "closedEdgeTopology": false,
+    "degenerateFaces": 0,
+    "dimensions": [
+      60.0,
+      18.392145,
+      60.0
+    ],
+    "duplicateFaces": 0,
+    "inconsistentEdges": 0,
+    "limitations": [
+      "Index-based edge checks; not a self-intersection or wall-thickness test.",
+      "A successful export does not establish physical printability."
+    ],
+    "nonManifoldEdges": 0,
+    "proceduralResolution": 28,
+    "triangles": 1568,
+    "unit": "mm",
+    "upAxis": "Y",
+    "vertices": 841
+  },
+  "triangleReduction": 0.75,
+  "unit": "mm"
+}
