@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "at": "2026-12-20T07:35:51.161203+00:00",
+  "nativeCADKernel": "OCCT via cadquery-ocp7.9.3.1.1",
+  "noInstall": true,
+  "checks": [
+    {
+      "case": "fluted-vessel",
+      "file": "fluted-vessel/faceted.step",
+      "sha256": "d57da65c86c3502507a94026acccf7f90f373a19daff430111a41a1642d6fc99",
+      "validShape": true,
+      "solids": 1,
+      "faces": 3072,
+      "dimensionsMM": [
+        36.89999791118164,
+        36.89999791118164,
+        30.000000200000002
+      ],
+      "volumeMM3": 7447.960448764249
+    },
+    {
+      "case": "bored-knob",
+      "file": "bored-knob/faceted.step",
+      "sha256": "2486c2afb7aed11e7393451fadff6bff5f48b8e25217b5a84944109f703f2128",
+      "validShape": true,
+      "solids": 1,
+      "faces": 3072,
+      "dimensionsMM": [
+        31.19999905559082,
+        31.19999905559082,
+        12.000000199999999
+      ],
+      "volumeMM3": 7885.317101429903
+    }
+  ],
+  "physicalPrinting": false,
+  "receiptNormalization": "Only file paths normalized to portable relative paths; observations unchanged.",
+  "originalReceiptSHA256": "0f312e8e71620aae858b97d795abbcfb2fcca8a592861ad0e8a230b03aa0cac2"
+}

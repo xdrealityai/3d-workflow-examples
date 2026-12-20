@@ -1,0 +1,240 @@
+{
+  "aiInferencePerformed": false,
+  "case": "ridge-terrain",
+  "files": {
+    "compressed": {
+      "boundaryEdges": 224,
+      "bytes": 18928,
+      "closedEdgeTopology": false,
+      "degenerateFaces": 0,
+      "dimensionsMM": [
+        59.99999865889549,
+        18.400829692167143,
+        59.99999865889549
+      ],
+      "duplicateFaces": 0,
+      "inconsistentEdges": 0,
+      "maxMM": [
+        29.999999329447746,
+        18.463442869353297,
+        29.999999329447746
+      ],
+      "method": "Decoded scene triangles; exact-coordinate edge incidence; no self-intersection or wall-thickness test",
+      "minMM": [
+        -29.999999329447746,
+        0.0626131771861542,
+        -29.999999329447746
+      ],
+      "nonManifoldEdges": 0,
+      "sha256": "920c4ec8835e8822894782316291b7dcafe8d5e29b25296567747fa98d793492",
+      "triangles": 6272,
+      "verticesByExactCoordinate": 3249
+    },
+    "converted.stl": {
+      "boundaryEdges": 74,
+      "bytes": 50084,
+      "closedEdgeTopology": false,
+      "degenerateFaces": 0,
+      "dimensionsMM": [
+        60.0,
+        60.0,
+        18.400828629732132
+      ],
+      "duplicateFaces": 0,
+      "inconsistentEdges": 0,
+      "maxMM": [
+        30.0,
+        30.0,
+        18.463441848754883
+      ],
+      "method": "Decoded scene triangles; exact-coordinate edge incidence; no self-intersection or wall-thickness test",
+      "minMM": [
+        -30.0,
+        -30.0,
+        0.06261321902275085
+      ],
+      "nonManifoldEdges": 0,
+      "sha256": "516d55006870b63ebdeef1c40f37c8cca238c6c7169440ea98ce08b886ea4160",
+      "triangles": 1000,
+      "upAxis": "Z",
+      "verticesByExactCoordinate": 538
+    },
+    "extracted.stl": {
+      "boundaryEdges": 224,
+      "bytes": 313684,
+      "closedEdgeTopology": false,
+      "degenerateFaces": 0,
+      "dimensionsMM": [
+        60.0,
+        60.0,
+        18.401357524096966
+      ],
+      "duplicateFaces": 0,
+      "inconsistentEdges": 0,
+      "maxMM": [
+        30.0,
+        30.0,
+        18.463706970214844
+      ],
+      "method": "Decoded scene triangles; exact-coordinate edge incidence; no self-intersection or wall-thickness test",
+      "minMM": [
+        -30.0,
+        -30.0,
+        0.06234944611787796
+      ],
+      "nonManifoldEdges": 0,
+      "sha256": "8fc617537a6efa958ccbae746a172650035bedfcb7b77bb7dbc27b6a1ec5e853",
+      "triangles": 6272,
+      "upAxis": "Z",
+      "verticesByExactCoordinate": 3249
+    },
+    "print-80mm.stl": {
+      "boundaryEdges": 224,
+      "bytes": 313684,
+      "closedEdgeTopology": false,
+      "degenerateFaces": 0,
+      "dimensionsMM": [
+        80.0,
+        80.0,
+        24.53514289855957
+      ],
+      "duplicateFaces": 0,
+      "inconsistentEdges": 0,
+      "maxMM": [
+        40.0,
+        40.0,
+        24.53514289855957
+      ],
+      "method": "Decoded scene triangles; exact-coordinate edge incidence; no self-intersection or wall-thickness test",
+      "minMM": [
+        -40.0,
+        -40.0,
+        0.0
+      ],
+      "nonManifoldEdges": 0,
+      "sha256": "2894ff8f722d09a7231dabcc0d4e33de042f3abad4dfa733002a3f247398a157",
+      "triangles": 6272,
+      "upAxis": "Z",
+      "verticesByExactCoordinate": 3249
+    },
+    "simplified": {
+      "boundaryEdges": 74,
+      "bytes": 5704,
+      "closedEdgeTopology": false,
+      "degenerateFaces": 0,
+      "dimensionsMM": [
+        59.99999865889549,
+        18.400829692167143,
+        59.99999865889549
+      ],
+      "duplicateFaces": 0,
+      "inconsistentEdges": 0,
+      "maxMM": [
+        29.999999329447746,
+        18.463442869353297,
+        29.999999329447746
+      ],
+      "method": "Decoded scene triangles; exact-coordinate edge incidence; no self-intersection or wall-thickness test",
+      "minMM": [
+        -29.999999329447746,
+        0.0626131771861542,
+        -29.999999329447746
+      ],
+      "nonManifoldEdges": 0,
+      "sha256": "5f3d8be481ab8a29b0729fcd0c51cd0a3b4bd0dce2f28bdb35641cccf06d0f9c",
+      "triangles": 1000,
+      "verticesByExactCoordinate": 538
+    },
+    "source": {
+      "boundaryEdges": 224,
+      "bytes": 115076,
+      "closedEdgeTopology": false,
+      "degenerateFaces": 0,
+      "dimensionsMM": [
+        59.99999865889549,
+        18.401357148832176,
+        59.99999865889549
+      ],
+      "duplicateFaces": 0,
+      "inconsistentEdges": 0,
+      "maxMM": [
+        29.999999329447746,
+        18.463706597685814,
+        29.999999329447746
+      ],
+      "method": "Decoded scene triangles; exact-coordinate edge incidence; no self-intersection or wall-thickness test",
+      "minMM": [
+        -29.999999329447746,
+        0.06234944885363802,
+        -29.999999329447746
+      ],
+      "nonManifoldEdges": 0,
+      "sha256": "8f245e39a2a500646bc00511010c5319bada2684e7b070260209466af9761eb1",
+      "triangles": 6272,
+      "verticesByExactCoordinate": 3249
+    }
+  },
+  "inputMetrics": {
+    "boundaryEdges": 224,
+    "closedEdgeTopology": false,
+    "degenerateFaces": 0,
+    "dimensions": [
+      60.0,
+      18.401357,
+      60.0
+    ],
+    "duplicateFaces": 0,
+    "inconsistentEdges": 0,
+    "limitations": [
+      "Index-based edge checks; not a self-intersection or wall-thickness test.",
+      "A successful export does not establish physical printability."
+    ],
+    "nonManifoldEdges": 0,
+    "proceduralResolution": 56,
+    "triangles": 6272,
+    "unit": "mm",
+    "upAxis": "Y",
+    "vertices": 3249
+  },
+  "operations": {
+    "3mf-to-stl": {
+      "boundaryEdges": 224,
+      "closedEdgeTopology": false,
+      "status": "exported",
+      "triangles": 6272
+    },
+    "compress": {
+      "actualTriangles": 6272,
+      "meshoptQuantization": true,
+      "savedPercent": 83.55173971983733,
+      "status": "exported",
+      "targetReached": null
+    },
+    "convert": {
+      "boundaryEdges": 74,
+      "closedEdgeTopology": false,
+      "status": "exported",
+      "triangles": 1000
+    },
+    "glb-to-step": {
+      "status": "expected_topology_rejection",
+      "visibleError": "XDReality: reading\nXDReality: processing\nXDReality: writing\nXDReality: error\nThis mesh has open edges. Close its surface in your editor; this exporter does not fill holes."
+    },
+    "print-prep": {
+      "boundaryEdges": 224,
+      "closedEdgeTopology": false,
+      "status": "exported",
+      "triangles": 6272
+    },
+    "simplify": {
+      "actualTriangles": 1000,
+      "meshoptQuantization": true,
+      "savedPercent": 95.04327574820118,
+      "status": "exported",
+      "targetReached": true
+    }
+  },
+  "physicalPrintingVerified": false,
+  "selfIntersectionAndWallThickness": "NOT_TESTED",
+  "visualQualityMetric": "NOT_MEASURED"
+}

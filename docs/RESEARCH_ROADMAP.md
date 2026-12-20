@@ -6,6 +6,8 @@ This document defines candidate studies. It is not a model release, experimental
 
 Three original procedural fixtures, six mesh variants, actual renders, measurements and file hashes are available. The examples intentionally expose closed versus open edge topology and export coordinates. They are a starting point for engineering validation, not a held-out AI benchmark. Do not tune a model against these examples and then report them as unseen test performance.
 
+December 20 update: the [processing technical report](PROCESSING_REPORT_2026-12-20.md) adds actual simplification, compression, conversion, print preparation, 3MF extraction and faceted STEP outputs for three higher-resolution inputs. All 17 exports were independently decoded or reopened; an open terrain STEP request was rejected. This is an engineering result, separate from the planned AI studies below.
+
 ## 2. Image-to-mesh generation (planned)
 
 Question: can an explicitly documented adaptation improve the suitability of generated meshes for a chosen downstream task while preserving geometry and appearance?

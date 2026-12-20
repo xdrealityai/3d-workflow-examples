@@ -1,0 +1,166 @@
+{
+  "GLBUnit": "m",
+  "OBJ_STL_3MFUnit": "mm",
+  "aiInferencePerformed": false,
+  "assetLicense": "CC0-1.0",
+  "cases": [
+    {
+      "expectedSTEP": "export",
+      "id": "fluted-vessel",
+      "inputMetrics": {
+        "boundaryEdges": 0,
+        "closedEdgeTopology": true,
+        "degenerateFaces": 0,
+        "dimensions": [
+          36.9,
+          30,
+          36.9
+        ],
+        "duplicateFaces": 0,
+        "inconsistentEdges": 0,
+        "limitations": [
+          "Index-based edge checks; not a self-intersection or wall-thickness test.",
+          "A successful export does not establish physical printability."
+        ],
+        "nonManifoldEdges": 0,
+        "proceduralResolution": 384,
+        "triangles": 3072,
+        "unit": "mm",
+        "upAxis": "Y",
+        "vertices": 1538
+      }
+    },
+    {
+      "expectedSTEP": "export",
+      "id": "bored-knob",
+      "inputMetrics": {
+        "boundaryEdges": 0,
+        "closedEdgeTopology": true,
+        "degenerateFaces": 0,
+        "dimensions": [
+          31.2,
+          12,
+          31.2
+        ],
+        "duplicateFaces": 0,
+        "inconsistentEdges": 0,
+        "limitations": [
+          "Index-based edge checks; not a self-intersection or wall-thickness test.",
+          "A successful export does not establish physical printability."
+        ],
+        "nonManifoldEdges": 0,
+        "proceduralResolution": 384,
+        "triangles": 3072,
+        "unit": "mm",
+        "upAxis": "Y",
+        "vertices": 1536
+      }
+    },
+    {
+      "expectedSTEP": "reject_open_boundary",
+      "id": "ridge-terrain",
+      "inputMetrics": {
+        "boundaryEdges": 224,
+        "closedEdgeTopology": false,
+        "degenerateFaces": 0,
+        "dimensions": [
+          60.0,
+          18.401357,
+          60.0
+        ],
+        "duplicateFaces": 0,
+        "inconsistentEdges": 0,
+        "limitations": [
+          "Index-based edge checks; not a self-intersection or wall-thickness test.",
+          "A successful export does not establish physical printability."
+        ],
+        "nonManifoldEdges": 0,
+        "proceduralResolution": 56,
+        "triangles": 6272,
+        "unit": "mm",
+        "upAxis": "Y",
+        "vertices": 3249
+      }
+    }
+  ],
+  "files": [
+    {
+      "bytes": 56172,
+      "path": "fluted-vessel/source.glb",
+      "sha256": "66302621546d03a7836a2f03c50bd76b79c22f80f71a7c7300a7b251d33e79cd"
+    },
+    {
+      "bytes": 86753,
+      "path": "fluted-vessel/source.obj",
+      "sha256": "b674c3d6cffd03eb9189b559b699f6584c34468d35594457f2ee6236b4258c56"
+    },
+    {
+      "bytes": 153684,
+      "path": "fluted-vessel/source.stl",
+      "sha256": "97bf6862c157f91aa2999e670424ed30d3d1c7552272cf2e4c0632c96e39779a"
+    },
+    {
+      "bytes": 190857,
+      "path": "fluted-vessel/source.3mf",
+      "sha256": "522f683e225370d65c7e5c0e94e212328da7094f13b0c723f83e6d369780fa09"
+    },
+    {
+      "bytes": 345021,
+      "path": "fluted-vessel/source.svg",
+      "sha256": "f987a4785b75a353f5c397a0209f34e58585dfdd2f0115630d38c7e4cb8abbda"
+    },
+    {
+      "bytes": 56092,
+      "path": "bored-knob/source.glb",
+      "sha256": "9a5bb397cf5409c9c8184fcdd273187945516083c7e4df0540c4c72a7f5118b7"
+    },
+    {
+      "bytes": 87497,
+      "path": "bored-knob/source.obj",
+      "sha256": "944637378febfb39b9f597f807ca19f68621bcae82b06230e260c991dfa5f9e1"
+    },
+    {
+      "bytes": 153684,
+      "path": "bored-knob/source.stl",
+      "sha256": "6083ab95330fe9ca89bf48769ccd568b352c58162ad440ca1a86a48ec388c5ac"
+    },
+    {
+      "bytes": 191559,
+      "path": "bored-knob/source.3mf",
+      "sha256": "17f36a2927a8006f982d84916a6b7bd71670cfbfaaef423d953dcf5ee2c8000b"
+    },
+    {
+      "bytes": 346551,
+      "path": "bored-knob/source.svg",
+      "sha256": "ed3886e2fd3a3f424d2b6c4e087034653da34b1b981ff02772e53ca58a27f7f6"
+    },
+    {
+      "bytes": 115076,
+      "path": "ridge-terrain/source.glb",
+      "sha256": "8f245e39a2a500646bc00511010c5319bada2684e7b070260209466af9761eb1"
+    },
+    {
+      "bytes": 209491,
+      "path": "ridge-terrain/source.obj",
+      "sha256": "3bc285808d2dfdb9287393590edea4b077a2b00a5317e36c5b502734c7449d95"
+    },
+    {
+      "bytes": 313684,
+      "path": "ridge-terrain/source.stl",
+      "sha256": "c52c123df104f38edce11f59acafa30abbc9091dde4c71a8722dfac8c0bd7490"
+    },
+    {
+      "bytes": 422952,
+      "path": "ridge-terrain/source.3mf",
+      "sha256": "aaf1465817f1660c98f1a0ac8f2a15e71b178a5a35a7bc77ecca1742405a1575"
+    },
+    {
+      "bytes": 708601,
+      "path": "ridge-terrain/source.svg",
+      "sha256": "24c7f787e5eb9b588851d79956d65146f0a93e942040aa5846e1215d3e05c0ec"
+    }
+  ],
+  "originalGeometry": true,
+  "physicalPrintingTested": false,
+  "schemaVersion": 1
+}

@@ -1,0 +1,1470 @@
+{
+  "ok": true,
+  "at": "2026-12-20T15:32:12.327808+08:00",
+  "scope": "18actualpublictoolruns,17exports,1expectedopenmeshrejection",
+  "sourceUnit": "GLBmeters/Y-up;STLand3MFmillimeters/Z-up",
+  "inputManifestSHA256": "94c12b769cdc732022e6e2fbe8e82b98accbb6b81203b38a7eaa43658546c12b",
+  "skillSHA256": "97951f7d10284f7472d8b63ccc6b0dfeebe5f45c04441ac4e954a688944fc661",
+  "paidModelCalls": 0,
+  "physicalPrinting": false,
+  "steps": [
+    {
+      "case": "fluted-vessel",
+      "operation": "simplify",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 14036,
+      "files": [
+        {
+          "path": "fluted-vessel/simplified.glb",
+          "bytes": 5440,
+          "sha256": "be3975dbf98202f6d74e9cf4802a8ca2f80f6f25448c8b18c2ab2720d8a7baa8"
+        },
+        {
+          "path": "fluted-vessel/simplified.glb.report.json",
+          "bytes": 2214,
+          "sha256": "ff10ee91acce03d693031765808485e2c3df4bbc652b630615feb08b9a69bafe"
+        }
+      ],
+      "phases": [
+        "idle",
+        "reading",
+        "processing",
+        "writing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/3d-model-simplifier",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:25:18.350Z",
+        "mode": "simplify",
+        "inputBytes": 56172,
+        "outputBytes": 5440,
+        "savedPercent": 90.31545965961689,
+        "before": {
+          "scenes": 1,
+          "nodes": 1,
+          "meshes": 1,
+          "materials": 1,
+          "textures": 0,
+          "animations": 0,
+          "skins": 0,
+          "triangles": 3072,
+          "renderedTriangles": 3072,
+          "dimensions": [
+            0.03689999878406525,
+            0.029999999329447746,
+            0.03689999878406525
+          ],
+          "bounds": {
+            "min": [
+              -0.018449999392032623,
+              0,
+              -0.018449999392032623
+            ],
+            "max": [
+              0.018449999392032623,
+              0.029999999329447746,
+              0.018449999392032623
+            ]
+          },
+          "coordinateSpace": "default scene, Y-up, source coordinate units"
+        },
+        "after": {
+          "scenes": 1,
+          "nodes": 1,
+          "meshes": 1,
+          "materials": 1,
+          "textures": 0,
+          "animations": 0,
+          "skins": 0,
+          "triangles": 1000,
+          "renderedTriangles": 1000,
+          "dimensions": [
+            0.036890989995299606,
+            0.0299990554460976,
+            0.03689999878406525
+          ],
+          "bounds": {
+            "min": [
+              -0.018451052199452533,
+              4.719416750731398e-07,
+              -0.018449999392032623
+            ],
+            "max": [
+              0.018439937795847072,
+              0.029999527387772673,
+              0.018449999392032623
+            ]
+          },
+          "coordinateSpace": "default scene, Y-up, source coordinate units"
+        },
+        "targetTriangles": 1000,
+        "actualTriangles": 1000,
+        "targetReached": true,
+        "compatibleWithMeshTools": true,
+        "errorTolerance": 0.01,
+        "lockBorder": false,
+        "meshoptQuantization": true,
+        "dimensionsRelativeChange": [
+          -0.000244140625,
+          -3.146277904145723e-05,
+          0
+        ],
+        "limitations": [
+          "Lossy triangle reduction, not quad retopology, CAD reconstruction, hole filling or printability certification.",
+          "Geometry and texture seams or the error budget may prevent the requested triangle target. The actual exported count is reported.",
+          "Texture images are retained; surface shape, normals, UV interpolation and bounds can change. Review appearance and dimensions before use.",
+          "Output uses Meshopt geometry compression and quantization; a compatible viewer is required."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "fluted-vessel",
+      "operation": "compress",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 21460,
+      "files": [
+        {
+          "path": "fluted-vessel/compressed.glb",
+          "bytes": 11776,
+          "sha256": "d8eba4049939a9803a3328ac621350b058d2c9345c13a1072f49a2336db9312d"
+        },
+        {
+          "path": "fluted-vessel/compressed.glb.report.json",
+          "bytes": 724,
+          "sha256": "c04b712c353d2dc1d8e15e6ad723ef9fb8f95107c6a8e99733e23b96b7de17dd"
+        }
+      ],
+      "phases": [
+        "reading",
+        "processing",
+        "writing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/glb-compressor",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:25:39.762Z",
+        "mode": "compress",
+        "inputBytes": 56172,
+        "outputBytes": 11776,
+        "savedPercent": 79.03581855728832,
+        "before": {
+          "scenes": 1,
+          "nodes": 1,
+          "meshes": 1,
+          "materials": 1,
+          "textures": 0,
+          "animations": 0,
+          "skins": 0
+        },
+        "after": {
+          "scenes": 1,
+          "nodes": 1,
+          "meshes": 1,
+          "materials": 1,
+          "textures": 0,
+          "animations": 0,
+          "skins": 0
+        },
+        "meshoptQuantization": true,
+        "textureMaxSize": null,
+        "textureEncoding": "unchanged",
+        "limitations": [
+          "Compare appearance in the target viewer. Compression is not guaranteed; geometry quantization and texture conversion are lossy when selected."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "fluted-vessel",
+      "operation": "convert",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 16378,
+      "files": [
+        {
+          "path": "fluted-vessel/converted.stl",
+          "bytes": 50084,
+          "sha256": "c47432ba8ad67463e79d9ef04e6c26888f698a2afc541b03dd03e9c7baedc5da"
+        },
+        {
+          "path": "fluted-vessel/converted.stl.report.json",
+          "bytes": 973,
+          "sha256": "ebe6324ca80afeaa132a1695c1ea451f9d64cb57acf0b8497b5b5d0f8d05de4a"
+        }
+      ],
+      "phases": [
+        "reading",
+        "processing",
+        "writing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/3d-model-converter",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:25:56.136Z",
+        "mode": "convert",
+        "inputBytes": 5440,
+        "outputBytes": 50084,
+        "input": "glb",
+        "output": "stl",
+        "before": {
+          "triangles": 1000,
+          "inputTriangles": 1000,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 0,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -0.01845105178654194,
+            4.719416892839945e-07,
+            -0.018449999392032623
+          ],
+          "max": [
+            0.018439937382936478,
+            0.02999952808022499,
+            0.018449999392032623
+          ],
+          "dimensions": [
+            0.036890989169478416,
+            0.029999056138535707,
+            0.03689999878406525
+          ],
+          "closedEdgeTopology": true
+        },
+        "units": "mm",
+        "limitations": [
+          "Static geometry conversion: textures, materials, animations, rigs and scene hierarchy are not exported.",
+          "GLB/OBJ output uses Y-up. STL output uses Z-up and millimeters; check dimensions in your slicer."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "fluted-vessel",
+      "operation": "print-prep",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 17038,
+      "files": [
+        {
+          "path": "fluted-vessel/print-80mm.stl",
+          "bytes": 153684,
+          "sha256": "174999474da945c3dd16bfed8f09c8a9b24e3ee8e87ae1587e26aa66082a0df5"
+        },
+        {
+          "path": "fluted-vessel/print-80mm.stl.report.json",
+          "bytes": 1442,
+          "sha256": "c5590c4a1ddcd151a3c468a47a95f9cfe6094f485cc4903993ba2bdddcead619"
+        }
+      ],
+      "phases": [
+        "idle",
+        "reading",
+        "processing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/3d-print-prep",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:26:13.101Z",
+        "mode": "print",
+        "inputBytes": 153684,
+        "outputBytes": 153684,
+        "units": "mm",
+        "coordinateUp": "Z",
+        "before": {
+          "triangles": 3072,
+          "inputTriangles": 3072,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 0,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -18.450000762939453,
+            0,
+            -18.450000762939453
+          ],
+          "max": [
+            18.450000762939453,
+            30,
+            18.450000762939453
+          ],
+          "dimensions": [
+            36.900001525878906,
+            30,
+            36.900001525878906
+          ],
+          "closedEdgeTopology": true
+        },
+        "after": {
+          "triangles": 3072,
+          "inputTriangles": 3072,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 0,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -40,
+            -40,
+            0
+          ],
+          "max": [
+            40,
+            40,
+            65.0406494140625
+          ],
+          "dimensions": [
+            80,
+            80,
+            65.0406494140625
+          ],
+          "closedEdgeTopology": true
+        },
+        "removedFaces": 0,
+        "cleanup": true,
+        "limitations": [
+          "Edge checks do not test self-intersections, wall thickness, supports, tolerances, materials or printer settings.",
+          "STL stores no unit metadata. Import into your slicer as millimeters.",
+          "No hole filling or automatic solid reconstruction is performed. Review all remaining issues in a slicer."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "fluted-vessel",
+      "operation": "3mf-to-stl",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 12845,
+      "files": [
+        {
+          "path": "fluted-vessel/extracted.stl",
+          "bytes": 153684,
+          "sha256": "3db423781bc5d9fd81e62c16c1a0b2c8058925125ddc34c10b5ce69fac57c1a1"
+        },
+        {
+          "path": "fluted-vessel/extracted.stl.report.json",
+          "bytes": 1250,
+          "sha256": "24aca775a56c87d634be149e312af58582a90e91babf13551bfb60b55d1550c0"
+        }
+      ],
+      "phases": [
+        "reading",
+        "processing",
+        "writing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/3mf-to-stl",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:26:25.629Z",
+        "mode": "convert",
+        "input": "3mf",
+        "output": "stl",
+        "inputBytes": 190857,
+        "outputBytes": 153684,
+        "units": "mm",
+        "coordinateUp": "Z",
+        "after": {
+          "triangles": 3072,
+          "inputTriangles": 3072,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 0,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -18.450000762939453,
+            -18.450000762939453,
+            0
+          ],
+          "max": [
+            18.450000762939453,
+            18.450000762939453,
+            30
+          ],
+          "dimensions": [
+            36.900001525878906,
+            36.900001525878906,
+            30
+          ],
+          "closedEdgeTopology": true
+        },
+        "source3MF": {
+          "sourceUnit": "millimeter",
+          "modelParts": 1,
+          "instances": 1,
+          "buildItems": 1,
+          "skippedItems": 0
+        },
+        "limitations": [
+          "Static triangle geometry only: colors, textures, material/AMS assignments, printer settings and G-code are not retained.",
+          "Build and component transforms are applied in millimeters. Unprinted items are skipped and counted.",
+          "Overlapping shells remain overlapping: no boolean union, solid repair, wall-thickness test or slicing is performed. Inspect the result in your slicer."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "fluted-vessel",
+      "operation": "glb-to-step",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 15429,
+      "files": [
+        {
+          "path": "fluted-vessel/faceted.step",
+          "bytes": 1138878,
+          "sha256": "d57da65c86c3502507a94026acccf7f90f373a19daff430111a41a1642d6fc99"
+        },
+        {
+          "path": "fluted-vessel/faceted.step.report.json",
+          "bytes": 2134,
+          "sha256": "8322cd7caa7b60572693abeb39b30db0acd62cb8519e5ddb0d74d3134cc9e005"
+        }
+      ],
+      "phases": [
+        "reading",
+        "processing",
+        "writing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/glb-to-step",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:26:41.369Z",
+        "mode": "convert",
+        "input": "glb",
+        "output": "step",
+        "inputBytes": 56172,
+        "outputBytes": 1138878,
+        "units": "mm",
+        "coordinateUp": "Z",
+        "sourceUnit": "m",
+        "before": {
+          "triangles": 3072,
+          "inputTriangles": 3072,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 0,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -0.018449999392032623,
+            0,
+            -0.018449999392032623
+          ],
+          "max": [
+            0.018449999392032623,
+            0.029999999329447746,
+            0.018449999392032623
+          ],
+          "dimensions": [
+            0.03689999878406525,
+            0.029999999329447746,
+            0.03689999878406525
+          ],
+          "closedEdgeTopology": true
+        },
+        "after": {
+          "triangles": 3072,
+          "inputTriangles": 3072,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 0,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -18.44999885559082,
+            -18.44999885559082,
+            0
+          ],
+          "max": [
+            18.44999885559082,
+            18.44999885559082,
+            30
+          ],
+          "dimensions": [
+            36.89999771118164,
+            36.89999771118164,
+            30
+          ],
+          "closedEdgeTopology": true
+        },
+        "step": {
+          "triangles": 3072,
+          "vertices": 1538,
+          "closedShells": 1,
+          "volumeMM3": 7447.960448764052,
+          "orientationReversed": false,
+          "entities": 23063,
+          "representation": "FACETED_BREP",
+          "schema": "AUTOMOTIVE_DESIGN",
+          "precisionMM": 1e-06,
+          "selfIntersectionCheck": false
+        },
+        "limitations": [
+          "Faceted STEP: one plane per source triangle; no analytic curve/surface fitting, parametric features or design history.",
+          "Only a single connected closed shell with consistent edge winding is accepted. No assembly, nested-shell or cavity reconstruction.",
+          "Self-intersections, wall thickness and manufacturing suitability are not checked. Reopen this actual STEP in your CAD application and run its validity check.",
+          "Source positions are kept in millimeters, Z-up. Textures, colors, materials, animation and scene hierarchy are omitted."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "bored-knob",
+      "operation": "simplify",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 18850,
+      "files": [
+        {
+          "path": "bored-knob/simplified.glb",
+          "bytes": 5080,
+          "sha256": "be032c6bb90179f087d49baa7af53bf68028426ba89bb908703c231d9c54ad79"
+        },
+        {
+          "path": "bored-knob/simplified.glb.report.json",
+          "bytes": 2205,
+          "sha256": "f436ed69b56e0d7f9a363d9781d48b6353af435a837601db73f69a6d4e88a151"
+        }
+      ],
+      "phases": [
+        "idle",
+        "reading",
+        "processing",
+        "writing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/3d-model-simplifier",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:27:00.021Z",
+        "mode": "simplify",
+        "inputBytes": 56092,
+        "outputBytes": 5080,
+        "savedPercent": 90.94345004635242,
+        "before": {
+          "scenes": 1,
+          "nodes": 1,
+          "meshes": 1,
+          "materials": 1,
+          "textures": 0,
+          "animations": 0,
+          "skins": 0,
+          "triangles": 3072,
+          "renderedTriangles": 3072,
+          "dimensions": [
+            0.031199999153614044,
+            0.012000000104308128,
+            0.031199999153614044
+          ],
+          "bounds": {
+            "min": [
+              -0.015599999576807022,
+              0,
+              -0.015599999576807022
+            ],
+            "max": [
+              0.015599999576807022,
+              0.012000000104308128,
+              0.015599999576807022
+            ]
+          },
+          "coordinateSpace": "default scene, Y-up, source coordinate units"
+        },
+        "after": {
+          "scenes": 1,
+          "nodes": 1,
+          "meshes": 1,
+          "materials": 1,
+          "textures": 0,
+          "animations": 0,
+          "skins": 0,
+          "triangles": 1000,
+          "renderedTriangles": 1000,
+          "dimensions": [
+            0.031199999153614044,
+            0.011998388489436795,
+            0.031199999153614044
+          ],
+          "bounds": {
+            "min": [
+              -0.015599999576807022,
+              8.058074356664946e-07,
+              -0.015599999576807022
+            ],
+            "max": [
+              0.015599999576807022,
+              0.011999194296872462,
+              0.015599999576807022
+            ]
+          },
+          "coordinateSpace": "default scene, Y-up, source coordinate units"
+        },
+        "targetTriangles": 1000,
+        "actualTriangles": 1000,
+        "targetReached": true,
+        "compatibleWithMeshTools": true,
+        "errorTolerance": 0.01,
+        "lockBorder": false,
+        "meshoptQuantization": true,
+        "dimensionsRelativeChange": [
+          0,
+          -0.00013430123811035655,
+          0
+        ],
+        "limitations": [
+          "Lossy triangle reduction, not quad retopology, CAD reconstruction, hole filling or printability certification.",
+          "Geometry and texture seams or the error budget may prevent the requested triangle target. The actual exported count is reported.",
+          "Texture images are retained; surface shape, normals, UV interpolation and bounds can change. Review appearance and dimensions before use.",
+          "Output uses Meshopt geometry compression and quantization; a compatible viewer is required."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "bored-knob",
+      "operation": "compress",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 17467,
+      "files": [
+        {
+          "path": "bored-knob/compressed.glb",
+          "bytes": 11448,
+          "sha256": "e37dccc19e26ae8cf6cd1150ef499c412213b94ad5fe590c7310eb450353ed6d"
+        },
+        {
+          "path": "bored-knob/compressed.glb.report.json",
+          "bytes": 724,
+          "sha256": "97e402ef3940113778ca44a39e07da7ffb23ce18da75f5d27be0b0cdb2e45f03"
+        }
+      ],
+      "phases": [
+        "reading",
+        "processing",
+        "writing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/glb-compressor",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:27:17.747Z",
+        "mode": "compress",
+        "inputBytes": 56092,
+        "outputBytes": 11448,
+        "savedPercent": 79.59067246666191,
+        "before": {
+          "scenes": 1,
+          "nodes": 1,
+          "meshes": 1,
+          "materials": 1,
+          "textures": 0,
+          "animations": 0,
+          "skins": 0
+        },
+        "after": {
+          "scenes": 1,
+          "nodes": 1,
+          "meshes": 1,
+          "materials": 1,
+          "textures": 0,
+          "animations": 0,
+          "skins": 0
+        },
+        "meshoptQuantization": true,
+        "textureMaxSize": null,
+        "textureEncoding": "unchanged",
+        "limitations": [
+          "Compare appearance in the target viewer. Compression is not guaranteed; geometry quantization and texture conversion are lossy when selected."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "bored-knob",
+      "operation": "convert",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 20736,
+      "files": [
+        {
+          "path": "bored-knob/converted.stl",
+          "bytes": 50084,
+          "sha256": "35b0011838abe182bab9fb5f380297017c5a4cc8047084a7d56f7a1cf258cb99"
+        },
+        {
+          "path": "bored-knob/converted.stl.report.json",
+          "bytes": 975,
+          "sha256": "e11c1887d4b19eac61b4d94ea9821b607ae6c7cc25b7c435587d8a8afbdd0e11"
+        }
+      ],
+      "phases": [
+        "reading",
+        "processing",
+        "writing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/3d-model-converter",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:27:38.384Z",
+        "mode": "convert",
+        "inputBytes": 5080,
+        "outputBytes": 50084,
+        "input": "glb",
+        "output": "stl",
+        "before": {
+          "triangles": 1000,
+          "inputTriangles": 1000,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 0,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -0.015599999576807022,
+            8.058074172367924e-07,
+            -0.015599999576807022
+          ],
+          "max": [
+            0.015599999576807022,
+            0.011999194510281086,
+            0.015599999576807022
+          ],
+          "dimensions": [
+            0.031199999153614044,
+            0.01199838870286385,
+            0.031199999153614044
+          ],
+          "closedEdgeTopology": true
+        },
+        "units": "mm",
+        "limitations": [
+          "Static geometry conversion: textures, materials, animations, rigs and scene hierarchy are not exported.",
+          "GLB/OBJ output uses Y-up. STL output uses Z-up and millimeters; check dimensions in your slicer."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "bored-knob",
+      "operation": "print-prep",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 14116,
+      "files": [
+        {
+          "path": "bored-knob/print-80mm.stl",
+          "bytes": 153684,
+          "sha256": "00caab16fc96705f19a2fb80d0f57e7264de211e987c5cf5b9d654a09b2e64aa"
+        },
+        {
+          "path": "bored-knob/print-80mm.stl.report.json",
+          "bytes": 1446,
+          "sha256": "98d22fd2de0ca3f6fd38c4a95d9834149c10eef027fcb225a8485a03f6add5d8"
+        }
+      ],
+      "phases": [
+        "idle",
+        "reading",
+        "processing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/3d-print-prep",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:27:52.621Z",
+        "mode": "print",
+        "inputBytes": 153684,
+        "outputBytes": 153684,
+        "units": "mm",
+        "coordinateUp": "Z",
+        "before": {
+          "triangles": 3072,
+          "inputTriangles": 3072,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 0,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -15.600000381469727,
+            0,
+            -15.600000381469727
+          ],
+          "max": [
+            15.600000381469727,
+            12,
+            15.600000381469727
+          ],
+          "dimensions": [
+            31.200000762939453,
+            12,
+            31.200000762939453
+          ],
+          "closedEdgeTopology": true
+        },
+        "after": {
+          "triangles": 3072,
+          "inputTriangles": 3072,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 0,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -40,
+            -40,
+            0
+          ],
+          "max": [
+            40,
+            40,
+            30.769229888916016
+          ],
+          "dimensions": [
+            80,
+            80,
+            30.769229888916016
+          ],
+          "closedEdgeTopology": true
+        },
+        "removedFaces": 0,
+        "cleanup": true,
+        "limitations": [
+          "Edge checks do not test self-intersections, wall thickness, supports, tolerances, materials or printer settings.",
+          "STL stores no unit metadata. Import into your slicer as millimeters.",
+          "No hole filling or automatic solid reconstruction is performed. Review all remaining issues in a slicer."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "bored-knob",
+      "operation": "3mf-to-stl",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 12689,
+      "files": [
+        {
+          "path": "bored-knob/extracted.stl",
+          "bytes": 153684,
+          "sha256": "7f7d03baaadce00e36d614d3057b3d1f35c9311af1ec4c250a915dbb55693328"
+        },
+        {
+          "path": "bored-knob/extracted.stl.report.json",
+          "bytes": 1250,
+          "sha256": "6c22bfeaae5abf3a42f2770570bf2bad31f0a57490cc7611475dbf9f8a419a0c"
+        }
+      ],
+      "phases": [
+        "reading",
+        "processing",
+        "writing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/3mf-to-stl",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:28:05.312Z",
+        "mode": "convert",
+        "input": "3mf",
+        "output": "stl",
+        "inputBytes": 191559,
+        "outputBytes": 153684,
+        "units": "mm",
+        "coordinateUp": "Z",
+        "after": {
+          "triangles": 3072,
+          "inputTriangles": 3072,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 0,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -15.600000381469727,
+            -15.600000381469727,
+            0
+          ],
+          "max": [
+            15.600000381469727,
+            15.600000381469727,
+            12
+          ],
+          "dimensions": [
+            31.200000762939453,
+            31.200000762939453,
+            12
+          ],
+          "closedEdgeTopology": true
+        },
+        "source3MF": {
+          "sourceUnit": "millimeter",
+          "modelParts": 1,
+          "instances": 1,
+          "buildItems": 1,
+          "skippedItems": 0
+        },
+        "limitations": [
+          "Static triangle geometry only: colors, textures, material/AMS assignments, printer settings and G-code are not retained.",
+          "Build and component transforms are applied in millimeters. Unprinted items are skipped and counted.",
+          "Overlapping shells remain overlapping: no boolean union, solid repair, wall-thickness test or slicing is performed. Inspect the result in your slicer."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "bored-knob",
+      "operation": "glb-to-step",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 19767,
+      "files": [
+        {
+          "path": "bored-knob/faceted.step",
+          "bytes": 1075451,
+          "sha256": "2486c2afb7aed11e7393451fadff6bff5f48b8e25217b5a84944109f703f2128"
+        },
+        {
+          "path": "bored-knob/faceted.step.report.json",
+          "bytes": 2136,
+          "sha256": "ace7ef1504bc5a95a1157951944a5aed42296141ae1fe39c4be70aeb5292eadc"
+        }
+      ],
+      "phases": [
+        "reading",
+        "processing",
+        "writing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/glb-to-step",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:28:25.257Z",
+        "mode": "convert",
+        "input": "glb",
+        "output": "step",
+        "inputBytes": 56092,
+        "outputBytes": 1075451,
+        "units": "mm",
+        "coordinateUp": "Z",
+        "sourceUnit": "m",
+        "before": {
+          "triangles": 3072,
+          "inputTriangles": 3072,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 0,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -0.015599999576807022,
+            0,
+            -0.015599999576807022
+          ],
+          "max": [
+            0.015599999576807022,
+            0.012000000104308128,
+            0.015599999576807022
+          ],
+          "dimensions": [
+            0.031199999153614044,
+            0.012000000104308128,
+            0.031199999153614044
+          ],
+          "closedEdgeTopology": true
+        },
+        "after": {
+          "triangles": 3072,
+          "inputTriangles": 3072,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 0,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -15.59999942779541,
+            -15.59999942779541,
+            0
+          ],
+          "max": [
+            15.59999942779541,
+            15.59999942779541,
+            12
+          ],
+          "dimensions": [
+            31.19999885559082,
+            31.19999885559082,
+            12
+          ],
+          "closedEdgeTopology": true
+        },
+        "step": {
+          "triangles": 3072,
+          "vertices": 1536,
+          "closedShells": 1,
+          "volumeMM3": 7885.317101429846,
+          "orientationReversed": false,
+          "entities": 23061,
+          "representation": "FACETED_BREP",
+          "schema": "AUTOMOTIVE_DESIGN",
+          "precisionMM": 1e-06,
+          "selfIntersectionCheck": false
+        },
+        "limitations": [
+          "Faceted STEP: one plane per source triangle; no analytic curve/surface fitting, parametric features or design history.",
+          "Only a single connected closed shell with consistent edge winding is accepted. No assembly, nested-shell or cavity reconstruction.",
+          "Self-intersections, wall thickness and manufacturing suitability are not checked. Reopen this actual STEP in your CAD application and run its validity check.",
+          "Source positions are kept in millimeters, Z-up. Textures, colors, materials, animation and scene hierarchy are omitted."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "ridge-terrain",
+      "operation": "simplify",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 15636,
+      "files": [
+        {
+          "path": "ridge-terrain/simplified.glb",
+          "bytes": 5704,
+          "sha256": "5f3d8be481ab8a29b0729fcd0c51cd0a3b4bd0dce2f28bdb35641cccf06d0f9c"
+        },
+        {
+          "path": "ridge-terrain/simplified.glb.report.json",
+          "bytes": 2226,
+          "sha256": "26c175b618836f6ade52ad9990aa841cdf18348ce7048ddbcf23f317cc07a08f"
+        }
+      ],
+      "phases": [
+        "idle",
+        "reading",
+        "processing",
+        "writing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/3d-model-simplifier",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:28:40.609Z",
+        "mode": "simplify",
+        "inputBytes": 115076,
+        "outputBytes": 5704,
+        "savedPercent": 95.04327574820118,
+        "before": {
+          "scenes": 1,
+          "nodes": 1,
+          "meshes": 1,
+          "materials": 1,
+          "textures": 0,
+          "animations": 0,
+          "skins": 0,
+          "triangles": 6272,
+          "renderedTriangles": 6272,
+          "dimensions": [
+            0.05999999865889549,
+            0.018401357148832176,
+            0.05999999865889549
+          ],
+          "bounds": {
+            "min": [
+              -0.029999999329447746,
+              6.234944885363802e-05,
+              -0.029999999329447746
+            ],
+            "max": [
+              0.029999999329447746,
+              0.018463706597685814,
+              0.029999999329447746
+            ]
+          },
+          "coordinateSpace": "default scene, Y-up, source coordinate units"
+        },
+        "after": {
+          "scenes": 1,
+          "nodes": 1,
+          "meshes": 1,
+          "materials": 1,
+          "textures": 0,
+          "animations": 0,
+          "skins": 0,
+          "triangles": 1000,
+          "renderedTriangles": 1000,
+          "dimensions": [
+            0.05999999865889549,
+            0.018400829619150683,
+            0.05999999865889549
+          ],
+          "bounds": {
+            "min": [
+              -0.029999999329447746,
+              6.261321369438466e-05,
+              -0.029999999329447746
+            ],
+            "max": [
+              0.029999999329447746,
+              0.018463442832845067,
+              0.029999999329447746
+            ]
+          },
+          "coordinateSpace": "default scene, Y-up, source coordinate units"
+        },
+        "targetTriangles": 1000,
+        "actualTriangles": 1000,
+        "targetReached": true,
+        "compatibleWithMeshTools": true,
+        "errorTolerance": 0.01,
+        "lockBorder": false,
+        "meshoptQuantization": true,
+        "dimensionsRelativeChange": [
+          0,
+          -2.8667976890321723e-05,
+          0
+        ],
+        "limitations": [
+          "Lossy triangle reduction, not quad retopology, CAD reconstruction, hole filling or printability certification.",
+          "Geometry and texture seams or the error budget may prevent the requested triangle target. The actual exported count is reported.",
+          "Texture images are retained; surface shape, normals, UV interpolation and bounds can change. Review appearance and dimensions before use.",
+          "Output uses Meshopt geometry compression and quantization; a compatible viewer is required."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "ridge-terrain",
+      "operation": "compress",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 14028,
+      "files": [
+        {
+          "path": "ridge-terrain/compressed.glb",
+          "bytes": 18928,
+          "sha256": "920c4ec8835e8822894782316291b7dcafe8d5e29b25296567747fa98d793492"
+        },
+        {
+          "path": "ridge-terrain/compressed.glb.report.json",
+          "bytes": 725,
+          "sha256": "3bcdd86c0267e4dc3152dc441897f7489a6c062b9d67dad274eb3b971dd5f832"
+        }
+      ],
+      "phases": [
+        "reading",
+        "processing",
+        "writing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/glb-compressor",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:28:54.793Z",
+        "mode": "compress",
+        "inputBytes": 115076,
+        "outputBytes": 18928,
+        "savedPercent": 83.55173971983733,
+        "before": {
+          "scenes": 1,
+          "nodes": 1,
+          "meshes": 1,
+          "materials": 1,
+          "textures": 0,
+          "animations": 0,
+          "skins": 0
+        },
+        "after": {
+          "scenes": 1,
+          "nodes": 1,
+          "meshes": 1,
+          "materials": 1,
+          "textures": 0,
+          "animations": 0,
+          "skins": 0
+        },
+        "meshoptQuantization": true,
+        "textureMaxSize": null,
+        "textureEncoding": "unchanged",
+        "limitations": [
+          "Compare appearance in the target viewer. Compression is not guaranteed; geometry quantization and texture conversion are lossy when selected."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "ridge-terrain",
+      "operation": "convert",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 18637,
+      "files": [
+        {
+          "path": "ridge-terrain/converted.stl",
+          "bytes": 50084,
+          "sha256": "516d55006870b63ebdeef1c40f37c8cca238c6c7169440ea98ce08b886ea4160"
+        },
+        {
+          "path": "ridge-terrain/converted.stl.report.json",
+          "bytes": 977,
+          "sha256": "96669c83b25a5078a9b2818c784800a7c5bbccf26dd3fb0297a767efc71812b9"
+        }
+      ],
+      "phases": [
+        "reading",
+        "processing",
+        "writing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/3d-model-converter",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:29:13.522Z",
+        "mode": "convert",
+        "inputBytes": 5704,
+        "outputBytes": 50084,
+        "input": "glb",
+        "output": "stl",
+        "before": {
+          "triangles": 1000,
+          "inputTriangles": 1000,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 74,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -0.029999999329447746,
+            6.26132168690674e-05,
+            -0.029999999329447746
+          ],
+          "max": [
+            0.029999999329447746,
+            0.018463442102074623,
+            0.029999999329447746
+          ],
+          "dimensions": [
+            0.05999999865889549,
+            0.018400828885205556,
+            0.05999999865889549
+          ],
+          "closedEdgeTopology": false
+        },
+        "units": "mm",
+        "limitations": [
+          "Static geometry conversion: textures, materials, animations, rigs and scene hierarchy are not exported.",
+          "GLB/OBJ output uses Y-up. STL output uses Z-up and millimeters; check dimensions in your slicer."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "ridge-terrain",
+      "operation": "print-prep",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 26141,
+      "files": [
+        {
+          "path": "ridge-terrain/print-80mm.stl",
+          "bytes": 313684,
+          "sha256": "2894ff8f722d09a7231dabcc0d4e33de042f3abad4dfa733002a3f247398a157"
+        },
+        {
+          "path": "ridge-terrain/print-80mm.stl.report.json",
+          "bytes": 1404,
+          "sha256": "fb4f928c0fd966ba8ccc41a6569cb8006d8e9ce0f87db28d5c913a362a2a5e6d"
+        }
+      ],
+      "phases": [
+        "idle",
+        "reading",
+        "processing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/3d-print-prep",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:29:39.623Z",
+        "mode": "print",
+        "inputBytes": 313684,
+        "outputBytes": 313684,
+        "units": "mm",
+        "coordinateUp": "Z",
+        "before": {
+          "triangles": 6272,
+          "inputTriangles": 6272,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 224,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -30,
+            0.06234944611787796,
+            -30
+          ],
+          "max": [
+            30,
+            18.463706970214844,
+            30
+          ],
+          "dimensions": [
+            60,
+            18.401357524096966,
+            60
+          ],
+          "closedEdgeTopology": false
+        },
+        "after": {
+          "triangles": 6272,
+          "inputTriangles": 6272,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 224,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -40,
+            -40,
+            0
+          ],
+          "max": [
+            40,
+            40,
+            24.53514289855957
+          ],
+          "dimensions": [
+            80,
+            80,
+            24.53514289855957
+          ],
+          "closedEdgeTopology": false
+        },
+        "removedFaces": 0,
+        "cleanup": true,
+        "limitations": [
+          "Edge checks do not test self-intersections, wall thickness, supports, tolerances, materials or printer settings.",
+          "STL stores no unit metadata. Import into your slicer as millimeters.",
+          "No hole filling or automatic solid reconstruction is performed. Review all remaining issues in a slicer."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "ridge-terrain",
+      "operation": "3mf-to-stl",
+      "status": "exported",
+      "exitCode": 0,
+      "elapsedMs": 18256,
+      "files": [
+        {
+          "path": "ridge-terrain/extracted.stl",
+          "bytes": 313684,
+          "sha256": "8fc617537a6efa958ccbae746a172650035bedfcb7b77bb7dbc27b6a1ec5e853"
+        },
+        {
+          "path": "ridge-terrain/extracted.stl.report.json",
+          "bytes": 1207,
+          "sha256": "1062badd826b2a346ce7fcb3f7076af1194a5a4cbc59095c61417e644fed0f16"
+        }
+      ],
+      "phases": [
+        "reading",
+        "processing",
+        "writing",
+        "preview",
+        "complete"
+      ],
+      "tool": "https://www.xdreality.ai/3mf-to-stl",
+      "modelReport": {
+        "tool": "XDReality",
+        "createdAt": "2026-12-20T07:29:57.960Z",
+        "mode": "convert",
+        "input": "3mf",
+        "output": "stl",
+        "inputBytes": 422952,
+        "outputBytes": 313684,
+        "units": "mm",
+        "coordinateUp": "Z",
+        "after": {
+          "triangles": 6272,
+          "inputTriangles": 6272,
+          "duplicateFaces": 0,
+          "degenerateFaces": 0,
+          "boundaryEdges": 224,
+          "nonManifoldEdges": 0,
+          "inconsistentEdges": 0,
+          "min": [
+            -30,
+            -30,
+            0.06234944611787796
+          ],
+          "max": [
+            30,
+            30,
+            18.463706970214844
+          ],
+          "dimensions": [
+            60,
+            60,
+            18.401357524096966
+          ],
+          "closedEdgeTopology": false
+        },
+        "source3MF": {
+          "sourceUnit": "millimeter",
+          "modelParts": 1,
+          "instances": 1,
+          "buildItems": 1,
+          "skippedItems": 0
+        },
+        "limitations": [
+          "Static triangle geometry only: colors, textures, material/AMS assignments, printer settings and G-code are not retained.",
+          "Build and component transforms are applied in millimeters. Unprinted items are skipped and counted.",
+          "Overlapping shells remain overlapping: no boolean union, solid repair, wall-thickness test or slicing is performed. Inspect the result in your slicer."
+        ]
+      },
+      "blockedNonReadRequests": []
+    },
+    {
+      "case": "ridge-terrain",
+      "operation": "glb-to-step",
+      "status": "expected_topology_rejection",
+      "exitCode": 1,
+      "files": [],
+      "visibleError": "XDReality: reading\nXDReality: processing\nXDReality: writing\nXDReality: error\nThis mesh has open edges. Close its surface in your editor; this exporter does not fill holes.",
+      "reconciledFromOriginalTerminalLogs": true,
+      "sourceControllerAssertionFailure": "Original test accepted closed/boundary/shell/watertight terms but missed actual open edges wording. No processing rerun."
+    }
+  ],
+  "originalControllerExit": 1,
+  "reconciledOfflineWithoutToolRerun": true
+}

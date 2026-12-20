@@ -1,0 +1,39 @@
+{
+  "tool": "XDReality",
+  "createdAt": "2026-12-20T07:29:13.522Z",
+  "mode": "convert",
+  "inputBytes": 5704,
+  "outputBytes": 50084,
+  "input": "glb",
+  "output": "stl",
+  "before": {
+    "triangles": 1000,
+    "inputTriangles": 1000,
+    "duplicateFaces": 0,
+    "degenerateFaces": 0,
+    "boundaryEdges": 74,
+    "nonManifoldEdges": 0,
+    "inconsistentEdges": 0,
+    "min": [
+      -0.029999999329447746,
+      0.0000626132168690674,
+      -0.029999999329447746
+    ],
+    "max": [
+      0.029999999329447746,
+      0.018463442102074623,
+      0.029999999329447746
+    ],
+    "dimensions": [
+      0.05999999865889549,
+      0.018400828885205556,
+      0.05999999865889549
+    ],
+    "closedEdgeTopology": false
+  },
+  "units": "mm",
+  "limitations": [
+    "Static geometry conversion: textures, materials, animations, rigs and scene hierarchy are not exported.",
+    "GLB/OBJ output uses Y-up. STL output uses Z-up and millimeters; check dimensions in your slicer."
+  ]
+}

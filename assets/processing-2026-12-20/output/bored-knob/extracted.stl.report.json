@@ -1,0 +1,48 @@
+{
+  "tool": "XDReality",
+  "createdAt": "2026-12-20T07:28:05.312Z",
+  "mode": "convert",
+  "input": "3mf",
+  "output": "stl",
+  "inputBytes": 191559,
+  "outputBytes": 153684,
+  "units": "mm",
+  "coordinateUp": "Z",
+  "after": {
+    "triangles": 3072,
+    "inputTriangles": 3072,
+    "duplicateFaces": 0,
+    "degenerateFaces": 0,
+    "boundaryEdges": 0,
+    "nonManifoldEdges": 0,
+    "inconsistentEdges": 0,
+    "min": [
+      -15.600000381469727,
+      -15.600000381469727,
+      0
+    ],
+    "max": [
+      15.600000381469727,
+      15.600000381469727,
+      12
+    ],
+    "dimensions": [
+      31.200000762939453,
+      31.200000762939453,
+      12
+    ],
+    "closedEdgeTopology": true
+  },
+  "source3MF": {
+    "sourceUnit": "millimeter",
+    "modelParts": 1,
+    "instances": 1,
+    "buildItems": 1,
+    "skippedItems": 0
+  },
+  "limitations": [
+    "Static triangle geometry only: colors, textures, material/AMS assignments, printer settings and G-code are not retained.",
+    "Build and component transforms are applied in millimeters. Unprinted items are skipped and counted.",
+    "Overlapping shells remain overlapping: no boolean union, solid repair, wall-thickness test or slicing is performed. Inspect the result in your slicer."
+  ]
+}

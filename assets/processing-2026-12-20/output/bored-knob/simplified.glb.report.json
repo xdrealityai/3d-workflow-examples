@@ -1,0 +1,84 @@
+{
+  "tool": "XDReality",
+  "createdAt": "2026-12-20T07:27:00.021Z",
+  "mode": "simplify",
+  "inputBytes": 56092,
+  "outputBytes": 5080,
+  "savedPercent": 90.94345004635242,
+  "before": {
+    "scenes": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "materials": 1,
+    "textures": 0,
+    "animations": 0,
+    "skins": 0,
+    "triangles": 3072,
+    "renderedTriangles": 3072,
+    "dimensions": [
+      0.031199999153614044,
+      0.012000000104308128,
+      0.031199999153614044
+    ],
+    "bounds": {
+      "min": [
+        -0.015599999576807022,
+        0,
+        -0.015599999576807022
+      ],
+      "max": [
+        0.015599999576807022,
+        0.012000000104308128,
+        0.015599999576807022
+      ]
+    },
+    "coordinateSpace": "default scene, Y-up, source coordinate units"
+  },
+  "after": {
+    "scenes": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "materials": 1,
+    "textures": 0,
+    "animations": 0,
+    "skins": 0,
+    "triangles": 1000,
+    "renderedTriangles": 1000,
+    "dimensions": [
+      0.031199999153614044,
+      0.011998388489436795,
+      0.031199999153614044
+    ],
+    "bounds": {
+      "min": [
+        -0.015599999576807022,
+        8.058074356664946e-7,
+        -0.015599999576807022
+      ],
+      "max": [
+        0.015599999576807022,
+        0.011999194296872462,
+        0.015599999576807022
+      ]
+    },
+    "coordinateSpace": "default scene, Y-up, source coordinate units"
+  },
+  "targetTriangles": 1000,
+  "actualTriangles": 1000,
+  "targetReached": true,
+  "compatibleWithMeshTools": true,
+  "errorTolerance": 0.01,
+  "lockBorder": false,
+  "meshoptQuantization": true,
+  "dimensionsRelativeChange": [
+    0,
+    -0.00013430123811035655,
+    0
+  ],
+  "limitations": [
+    "Lossy triangle reduction, not quad retopology, CAD reconstruction, hole filling or printability certification.",
+    "Geometry and texture seams or the error budget may prevent the requested triangle target. The actual exported count is reported.",
+    "Texture images are retained; surface shape, normals, UV interpolation and bounds can change. Review appearance and dimensions before use.",
+    "Output uses Meshopt geometry compression and quantization; a compatible viewer is required."
+  ]
+}

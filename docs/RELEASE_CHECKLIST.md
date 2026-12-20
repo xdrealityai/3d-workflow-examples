@@ -8,6 +8,14 @@ For this example release:
 - Read back the published commit and blob identities. A GitHub Actions workflow being present is not proof that its remote run passed.
 - Record actual availability separately from research plans. No AI inference, weight download, training, payment or physical printer operation is part of this examples release.
 
+For the December 20 processing cases:
+
+- Keep the original procedural coarse fixtures distinct from actual tool exports. Publish inputs, original exported bytes/reports, settings, negative results and file hashes.
+- Independently decode GLB and parse STL, compare reported and observed counts/dimensions, and reopen STEP with a native CAD kernel. Record which validator performed each check.
+- Preserve controller failures and offline reconciliation. Do not replay processing merely to obtain a clean controller log.
+- Check the entire public bundle with `python3 scripts/check_processing_assets.py`. CI reopens existing files; it does not dispatch browser processing, paid generation or printer jobs.
+- Keep measured size/count changes separate from unmeasured geometry fidelity, texture quality, self-intersections, wall thickness and physical printing.
+
 For a future model or paper:
 
 - Record code/base revisions, all artifact origins, applicable code/weight/data licenses and redistribution conditions.

@@ -1,0 +1,80 @@
+{
+  "tool": "XDReality",
+  "createdAt": "2026-12-20T07:28:25.257Z",
+  "mode": "convert",
+  "input": "glb",
+  "output": "step",
+  "inputBytes": 56092,
+  "outputBytes": 1075451,
+  "units": "mm",
+  "coordinateUp": "Z",
+  "sourceUnit": "m",
+  "before": {
+    "triangles": 3072,
+    "inputTriangles": 3072,
+    "duplicateFaces": 0,
+    "degenerateFaces": 0,
+    "boundaryEdges": 0,
+    "nonManifoldEdges": 0,
+    "inconsistentEdges": 0,
+    "min": [
+      -0.015599999576807022,
+      0,
+      -0.015599999576807022
+    ],
+    "max": [
+      0.015599999576807022,
+      0.012000000104308128,
+      0.015599999576807022
+    ],
+    "dimensions": [
+      0.031199999153614044,
+      0.012000000104308128,
+      0.031199999153614044
+    ],
+    "closedEdgeTopology": true
+  },
+  "after": {
+    "triangles": 3072,
+    "inputTriangles": 3072,
+    "duplicateFaces": 0,
+    "degenerateFaces": 0,
+    "boundaryEdges": 0,
+    "nonManifoldEdges": 0,
+    "inconsistentEdges": 0,
+    "min": [
+      -15.59999942779541,
+      -15.59999942779541,
+      0
+    ],
+    "max": [
+      15.59999942779541,
+      15.59999942779541,
+      12
+    ],
+    "dimensions": [
+      31.19999885559082,
+      31.19999885559082,
+      12
+    ],
+    "closedEdgeTopology": true
+  },
+  "step": {
+    "triangles": 3072,
+    "vertices": 1536,
+    "closedShells": 1,
+    "volumeMM3": 7885.317101429846,
+    "orientationReversed": false,
+    "entities": 23061,
+    "representation": "FACETED_BREP",
+    "schema": "AUTOMOTIVE_DESIGN",
+    "precisionMM": 0.000001,
+    "selfIntersectionCheck": false
+  },
+  "limitations": [
+    "Faceted STEP: one plane per source triangle; no analytic curve/surface fitting, parametric features or design history.",
+    "Only a single connected closed shell with consistent edge winding is accepted. No assembly, nested-shell or cavity reconstruction.",
+    "Self-intersections, wall thickness and manufacturing suitability are not checked. Reopen this actual STEP in your CAD application and run its validity check.",
+    "Source positions are kept in millimeters, Z-up. Textures, colors, materials, animation and scene hierarchy are omitted."
+  ]
+}

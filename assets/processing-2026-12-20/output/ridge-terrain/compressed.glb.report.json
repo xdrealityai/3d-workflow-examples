@@ -1,0 +1,32 @@
+{
+  "tool": "XDReality",
+  "createdAt": "2026-12-20T07:28:54.793Z",
+  "mode": "compress",
+  "inputBytes": 115076,
+  "outputBytes": 18928,
+  "savedPercent": 83.55173971983733,
+  "before": {
+    "scenes": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "materials": 1,
+    "textures": 0,
+    "animations": 0,
+    "skins": 0
+  },
+  "after": {
+    "scenes": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "materials": 1,
+    "textures": 0,
+    "animations": 0,
+    "skins": 0
+  },
+  "meshoptQuantization": true,
+  "textureMaxSize": null,
+  "textureEncoding": "unchanged",
+  "limitations": [
+    "Compare appearance in the target viewer. Compression is not guaranteed; geometry quantization and texture conversion are lossy when selected."
+  ]
+}

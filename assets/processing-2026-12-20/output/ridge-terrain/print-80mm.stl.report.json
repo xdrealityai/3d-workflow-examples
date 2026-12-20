@@ -1,0 +1,66 @@
+{
+  "tool": "XDReality",
+  "createdAt": "2026-12-20T07:29:39.623Z",
+  "mode": "print",
+  "inputBytes": 313684,
+  "outputBytes": 313684,
+  "units": "mm",
+  "coordinateUp": "Z",
+  "before": {
+    "triangles": 6272,
+    "inputTriangles": 6272,
+    "duplicateFaces": 0,
+    "degenerateFaces": 0,
+    "boundaryEdges": 224,
+    "nonManifoldEdges": 0,
+    "inconsistentEdges": 0,
+    "min": [
+      -30,
+      0.06234944611787796,
+      -30
+    ],
+    "max": [
+      30,
+      18.463706970214844,
+      30
+    ],
+    "dimensions": [
+      60,
+      18.401357524096966,
+      60
+    ],
+    "closedEdgeTopology": false
+  },
+  "after": {
+    "triangles": 6272,
+    "inputTriangles": 6272,
+    "duplicateFaces": 0,
+    "degenerateFaces": 0,
+    "boundaryEdges": 224,
+    "nonManifoldEdges": 0,
+    "inconsistentEdges": 0,
+    "min": [
+      -40,
+      -40,
+      0
+    ],
+    "max": [
+      40,
+      40,
+      24.53514289855957
+    ],
+    "dimensions": [
+      80,
+      80,
+      24.53514289855957
+    ],
+    "closedEdgeTopology": false
+  },
+  "removedFaces": 0,
+  "cleanup": true,
+  "limitations": [
+    "Edge checks do not test self-intersections, wall thickness, supports, tolerances, materials or printer settings.",
+    "STL stores no unit metadata. Import into your slicer as millimeters.",
+    "No hole filling or automatic solid reconstruction is performed. Review all remaining issues in a slicer."
+  ]
+}

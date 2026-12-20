@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "assetLicense": "CC0-1.0",
+  "files": [
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 1862,
+      "sha256": "4f10a820ac9ecaac3caa8d87d887d0f9c9aff6d448b2b9c1dfab5ab9838b4106"
+    },
+    {
+      "path": "comparison.png",
+      "bytes": 133653,
+      "sha256": "ec9066bb8c2f79cf1bf82d3ae02d78e6d52b894a5997c294d72e82e17396764f"
+    },
+    {
+      "path": "inputs/bored-knob/source.3mf",
+      "bytes": 191559,
+      "sha256": "17f36a2927a8006f982d84916a6b7bd71670cfbfaaef423d953dcf5ee2c8000b"
+    },
+    {
+      "path": "inputs/bored-knob/source.glb",
+      "bytes": 56092,
+      "sha256": "9a5bb397cf5409c9c8184fcdd273187945516083c7e4df0540c4c72a7f5118b7"
+    },
+    {
+      "path": "inputs/bored-knob/source.obj",
+      "bytes": 87497,
+      "sha256": "944637378febfb39b9f597f807ca19f68621bcae82b06230e260c991dfa5f9e1"
+    },
+    {
+      "path": "inputs/bored-knob/source.stl",
+      "bytes": 153684,
+      "sha256": "6083ab95330fe9ca89bf48769ccd568b352c58162ad440ca1a86a48ec388c5ac"
+    },
+    {
+      "path": "inputs/bored-knob/source.svg",
+      "bytes": 346551,
+      "sha256": "ed3886e2fd3a3f424d2b6c4e087034653da34b1b981ff02772e53ca58a27f7f6"
+    },
+    {
+      "path": "inputs/fluted-vessel/source.3mf",
+      "bytes": 190857,
+      "sha256": "522f683e225370d65c7e5c0e94e212328da7094f13b0c723f83e6d369780fa09"
+    },
+    {
+      "path": "inputs/fluted-vessel/source.glb",
+      "bytes": 56172,
+      "sha256": "66302621546d03a7836a2f03c50bd76b79c22f80f71a7c7300a7b251d33e79cd"
+    },
+    {
+      "path": "inputs/fluted-vessel/source.obj",
+      "bytes": 86753,
+      "sha256": "b674c3d6cffd03eb9189b559b699f6584c34468d35594457f2ee6236b4258c56"
+    },
+    {
+      "path": "inputs/fluted-vessel/source.stl",
+      "bytes": 153684,
+      "sha256": "97bf6862c157f91aa2999e670424ed30d3d1c7552272cf2e4c0632c96e39779a"
+    },
+    {
+      "path": "inputs/fluted-vessel/source.svg",
+      "bytes": 345021,
+      "sha256": "f987a4785b75a353f5c397a0209f34e58585dfdd2f0115630d38c7e4cb8abbda"
+    },
+    {
+      "path": "inputs/manifest.json",
+      "bytes": 4751,
+      "sha256": "94c12b769cdc732022e6e2fbe8e82b98accbb6b81203b38a7eaa43658546c12b"
+    },
+    {
+      "path": "inputs/ridge-terrain/source.3mf",
+      "bytes": 422952,
+      "sha256": "aaf1465817f1660c98f1a0ac8f2a15e71b178a5a35a7bc77ecca1742405a1575"
+    },
+    {
+      "path": "inputs/ridge-terrain/source.glb",
+      "bytes": 115076,
+      "sha256": "8f245e39a2a500646bc00511010c5319bada2684e7b070260209466af9761eb1"
+    },
+    {
+      "path": "inputs/ridge-terrain/source.obj",
+      "bytes": 209491,
+      "sha256": "3bc285808d2dfdb9287393590edea4b077a2b00a5317e36c5b502734c7449d95"
+    },
+    {
+      "path": "inputs/ridge-terrain/source.stl",
+      "bytes": 313684,
+      "sha256": "c52c123df104f38edce11f59acafa30abbc9091dde4c71a8722dfac8c0bd7490"
+    },
+    {
+      "path": "inputs/ridge-terrain/source.svg",
+      "bytes": 708601,
+      "sha256": "24c7f787e5eb9b588851d79956d65146f0a93e942040aa5846e1215d3e05c0ec"
+    },
+    {
+      "path": "native-validation.json",
+      "bytes": 1159,
+      "sha256": "6fb9b16613ce13cbe7594c4050ec999eaf0d622933a18e1e44d97628451334d2"
+    },
+    {
+      "path": "output/PROCESSING_RUN.json",
+      "bytes": 44289,
+      "sha256": "dcb67490660629a634db7f969b4b8572237d8bd3622900e33f2ad2c6305f3353"
+    },
+    {
+      "path": "output/bored-knob/compressed.glb",
+      "bytes": 11448,
+      "sha256": "e37dccc19e26ae8cf6cd1150ef499c412213b94ad5fe590c7310eb450353ed6d"
+    },
+    {
+      "path": "output/bored-knob/compressed.glb.report.json",
+      "bytes": 724,
+      "sha256": "97e402ef3940113778ca44a39e07da7ffb23ce18da75f5d27be0b0cdb2e45f03"
+    },
+    {
+      "path": "output/bored-knob/converted.stl",
+      "bytes": 50084,
+      "sha256": "35b0011838abe182bab9fb5f380297017c5a4cc8047084a7d56f7a1cf258cb99"
+    },
+    {
+      "path": "output/bored-knob/converted.stl.report.json",
+      "bytes": 975,
+      "sha256": "e11c1887d4b19eac61b4d94ea9821b607ae6c7cc25b7c435587d8a8afbdd0e11"
+    },
+    {
+      "path": "output/bored-knob/extracted.stl",
+      "bytes": 153684,
+      "sha256": "7f7d03baaadce00e36d614d3057b3d1f35c9311af1ec4c250a915dbb55693328"
+    },
+    {
+      "path": "output/bored-knob/extracted.stl.report.json",
+      "bytes": 1250,
+      "sha256": "6c22bfeaae5abf3a42f2770570bf2bad31f0a57490cc7611475dbf9f8a419a0c"
+    },
+    {
+      "path": "output/bored-knob/faceted.step",
+      "bytes": 1075451,
+      "sha256": "2486c2afb7aed11e7393451fadff6bff5f48b8e25217b5a84944109f703f2128"
+    },
+    {
+      "path": "output/bored-knob/faceted.step.report.json",
+      "bytes": 2136,
+      "sha256": "ace7ef1504bc5a95a1157951944a5aed42296141ae1fe39c4be70aeb5292eadc"
+    },
+    {
+      "path": "output/bored-knob/print-80mm.stl",
+      "bytes": 153684,
+      "sha256": "00caab16fc96705f19a2fb80d0f57e7264de211e987c5cf5b9d654a09b2e64aa"
+    },
+    {
+      "path": "output/bored-knob/print-80mm.stl.report.json",
+      "bytes": 1446,
+      "sha256": "98d22fd2de0ca3f6fd38c4a95d9834149c10eef027fcb225a8485a03f6add5d8"
+    },
+    {
+      "path": "output/bored-knob/simplified.glb",
+      "bytes": 5080,
+      "sha256": "be032c6bb90179f087d49baa7af53bf68028426ba89bb908703c231d9c54ad79"
+    },
+    {
+      "path": "output/bored-knob/simplified.glb.report.json",
+      "bytes": 2205,
+      "sha256": "f436ed69b56e0d7f9a363d9781d48b6353af435a837601db73f69a6d4e88a151"
+    },
+    {
+      "path": "output/fluted-vessel/compressed.glb",
+      "bytes": 11776,
+      "sha256": "d8eba4049939a9803a3328ac621350b058d2c9345c13a1072f49a2336db9312d"
+    },
+    {
+      "path": "output/fluted-vessel/compressed.glb.report.json",
+      "bytes": 724,
+      "sha256": "c04b712c353d2dc1d8e15e6ad723ef9fb8f95107c6a8e99733e23b96b7de17dd"
+    },
+    {
+      "path": "output/fluted-vessel/converted.stl",
+      "bytes": 50084,
+      "sha256": "c47432ba8ad67463e79d9ef04e6c26888f698a2afc541b03dd03e9c7baedc5da"
+    },
+    {
+      "path": "output/fluted-vessel/converted.stl.report.json",
+      "bytes": 973,
+      "sha256": "ebe6324ca80afeaa132a1695c1ea451f9d64cb57acf0b8497b5b5d0f8d05de4a"
+    },
+    {
+      "path": "output/fluted-vessel/extracted.stl",
+      "bytes": 153684,
+      "sha256": "3db423781bc5d9fd81e62c16c1a0b2c8058925125ddc34c10b5ce69fac57c1a1"
+    },
+    {
+      "path": "output/fluted-vessel/extracted.stl.report.json",
+      "bytes": 1250,
+      "sha256": "24aca775a56c87d634be149e312af58582a90e91babf13551bfb60b55d1550c0"
+    },
+    {
+      "path": "output/fluted-vessel/faceted.step",
+      "bytes": 1138878,
+      "sha256": "d57da65c86c3502507a94026acccf7f90f373a19daff430111a41a1642d6fc99"
+    },
+    {
+      "path": "output/fluted-vessel/faceted.step.report.json",
+      "bytes": 2134,
+      "sha256": "8322cd7caa7b60572693abeb39b30db0acd62cb8519e5ddb0d74d3134cc9e005"
+    },
+    {
+      "path": "output/fluted-vessel/print-80mm.stl",
+      "bytes": 153684,
+      "sha256": "174999474da945c3dd16bfed8f09c8a9b24e3ee8e87ae1587e26aa66082a0df5"
+    },
+    {
+      "path": "output/fluted-vessel/print-80mm.stl.report.json",
+      "bytes": 1442,
+      "sha256": "c5590c4a1ddcd151a3c468a47a95f9cfe6094f485cc4903993ba2bdddcead619"
+    },
+    {
+      "path": "output/fluted-vessel/simplified.glb",
+      "bytes": 5440,
+      "sha256": "be3975dbf98202f6d74e9cf4802a8ca2f80f6f25448c8b18c2ab2720d8a7baa8"
+    },
+    {
+      "path": "output/fluted-vessel/simplified.glb.report.json",
+      "bytes": 2214,
+      "sha256": "ff10ee91acce03d693031765808485e2c3df4bbc652b630615feb08b9a69bafe"
+    },
+    {
+      "path": "output/ridge-terrain/compressed.glb",
+      "bytes": 18928,
+      "sha256": "920c4ec8835e8822894782316291b7dcafe8d5e29b25296567747fa98d793492"
+    },
+    {
+      "path": "output/ridge-terrain/compressed.glb.report.json",
+      "bytes": 725,
+      "sha256": "3bcdd86c0267e4dc3152dc441897f7489a6c062b9d67dad274eb3b971dd5f832"
+    },
+    {
+      "path": "output/ridge-terrain/converted.stl",
+      "bytes": 50084,
+      "sha256": "516d55006870b63ebdeef1c40f37c8cca238c6c7169440ea98ce08b886ea4160"
+    },
+    {
+      "path": "output/ridge-terrain/converted.stl.report.json",
+      "bytes": 977,
+      "sha256": "96669c83b25a5078a9b2818c784800a7c5bbccf26dd3fb0297a767efc71812b9"
+    },
+    {
+      "path": "output/ridge-terrain/extracted.stl",
+      "bytes": 313684,
+      "sha256": "8fc617537a6efa958ccbae746a172650035bedfcb7b77bb7dbc27b6a1ec5e853"
+    },
+    {
+      "path": "output/ridge-terrain/extracted.stl.report.json",
+      "bytes": 1207,
+      "sha256": "1062badd826b2a346ce7fcb3f7076af1194a5a4cbc59095c61417e644fed0f16"
+    },
+    {
+      "path": "output/ridge-terrain/print-80mm.stl",
+      "bytes": 313684,
+      "sha256": "2894ff8f722d09a7231dabcc0d4e33de042f3abad4dfa733002a3f247398a157"
+    },
+    {
+      "path": "output/ridge-terrain/print-80mm.stl.report.json",
+      "bytes": 1404,
+      "sha256": "fb4f928c0fd966ba8ccc41a6569cb8006d8e9ce0f87db28d5c913a362a2a5e6d"
+    },
+    {
+      "path": "output/ridge-terrain/simplified.glb",
+      "bytes": 5704,
+      "sha256": "5f3d8be481ab8a29b0729fcd0c51cd0a3b4bd0dce2f28bdb35641cccf06d0f9c"
+    },
+    {
+      "path": "output/ridge-terrain/simplified.glb.report.json",
+      "bytes": 2226,
+      "sha256": "26c175b618836f6ade52ad9990aa841cdf18348ce7048ddbcf23f317cc07a08f"
+    },
+    {
+      "path": "verification/INDEPENDENT_VERIFICATION.json",
+      "bytes": 23273,
+      "sha256": "6b71ce0488288f728aafd8c63d1e30ec90584ae9f6b0784acf4e03faf241bceb"
+    },
+    {
+      "path": "verification/bored-knob/compressed.svg",
+      "bytes": 346557,
+      "sha256": "2fbbafad945fc08b442e83a613913b2ef32cc1925cbda736fd95cb4a60334289"
+    },
+    {
+      "path": "verification/bored-knob/simplified.svg",
+      "bytes": 112898,
+      "sha256": "a5451a4c9b64e2268d72fa8eb104d297e189c661c2292a5e87710791106a0161"
+    },
+    {
+      "path": "verification/bored-knob/source.svg",
+      "bytes": 346553,
+      "sha256": "e7628a45aae2775e8f4471008f10554296f9fdf08255bb86d19a704000879d7c"
+    },
+    {
+      "path": "verification/bored-knob/verification.json",
+      "bytes": 6754,
+      "sha256": "1b50d2943ca0bbba88db61b039ad355d5e74401c25f7ec0c16ada14c504bdad8"
+    },
+    {
+      "path": "verification/fluted-vessel/compressed.svg",
+      "bytes": 345027,
+      "sha256": "c18532c5588413a8beec0b1d1f4481ef0e6baead5e3c75e186e748c4e1edf834"
+    },
+    {
+      "path": "verification/fluted-vessel/simplified.svg",
+      "bytes": 112534,
+      "sha256": "de904f706fcd339c62986a0cccd302b3edd6ef534dbe429bf1d3c3c237cb0388"
+    },
+    {
+      "path": "verification/fluted-vessel/source.svg",
+      "bytes": 345023,
+      "sha256": "1ad294ed06319a4c4604469bb18fc93d6aba5376e3f1ad2e0d7a32501b004198"
+    },
+    {
+      "path": "verification/fluted-vessel/verification.json",
+      "bytes": 6749,
+      "sha256": "2bfcf6c5bc90787493f6e3bba464282fdd19909d5e63ebd1bec392f60ebdfcba"
+    },
+    {
+      "path": "verification/ridge-terrain/compressed.svg",
+      "bytes": 708607,
+      "sha256": "98a2bd8bc2b702ed4e1440b58e13c00dee1dfa47a6c5094175029fa258ef452b"
+    },
+    {
+      "path": "verification/ridge-terrain/simplified.svg",
+      "bytes": 113244,
+      "sha256": "981a57c34bbfab5400a23732c0f68dc831281f8c3fbf4c7771e2c8fb6416a978"
+    },
+    {
+      "path": "verification/ridge-terrain/source.svg",
+      "bytes": 708603,
+      "sha256": "63833de78d9c490577fb6976154c512d1dd88b809b414a74f4235c63ec7631ae"
+    },
+    {
+      "path": "verification/ridge-terrain/verification.json",
+      "bytes": 6642,
+      "sha256": "77f2500fa429080db329ef4d23f12f003db4993199e8c7633d8185c448dadef5"
+    }
+  ]
+}
